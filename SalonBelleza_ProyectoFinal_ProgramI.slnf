@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "SalonBelleza.slnx",
+    "projects": [
+      "SalonBelleza\\SalonBelleza.csproj"
+    ]
+  }
+}
