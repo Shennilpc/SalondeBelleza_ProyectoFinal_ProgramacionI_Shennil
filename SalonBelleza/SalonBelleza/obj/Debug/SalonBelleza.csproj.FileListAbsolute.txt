@@ -1,0 +1,14 @@
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\bin\Debug\SalonBelleza.exe.config
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\bin\Debug\SalonBelleza.exe
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\bin\Debug\SalonBelleza.pdb
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.csproj.AssemblyReference.cache
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.Properties.Resources.resources
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.csproj.GenerateResource.cache
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.csproj.CoreCompileInputs.cache
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.exe
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.pdb
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.Vista.FrmMenu.resources
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.Vista.FrmClientes.resources
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.Vista.FrmEmpleados.resources
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.Vista.FrmCitas.resources
+C:\Users\JC\source\repos\SalonBelleza\SalonBelleza\obj\Debug\SalonBelleza.Vista.FrmServicios.resources
